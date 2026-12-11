@@ -1,0 +1,217 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Sohani ❤️</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Georgia, serif;
+  background: linear-gradient(135deg,#ffe0eb,#ffc1d6,#f8d5ff);
+  color: #8b2451;
+  text-align: center;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+.heart {
+  position: fixed;
+  bottom: -30px;
+  animation: float 7s linear infinite;
+  pointer-events: none;
+  z-index: 0;
+}
+
+@keyframes float {
+  to {
+    transform: translateY(-110vh) rotate(360deg);
+    opacity: 0;
+  }
+}
+
+.container {
+  position: relative;
+  z-index: 1;
+  padding: 65px 20px;
+  max-width: 600px;
+  margin: auto;
+}
+
+h1 {
+  font-size: 36px;
+  margin: 20px 0;
+}
+
+.subtitle {
+  font-size: 17px;
+  line-height: 1.7;
+}
+
+.card {
+  background: rgba(255,255,255,.75);
+  border-radius: 25px;
+  padding: 28px 20px;
+  margin-top: 30px;
+  box-shadow: 0 10px 35px #d77a9c55;
+}
+
+button {
+  background: #e94f87;
+  border: none;
+  color: white;
+  padding: 15px 27px;
+  border-radius: 30px;
+  font-size: 16px;
+  margin-top: 25px;
+  cursor: pointer;
+}
+
+button:active {
+  transform: scale(.96);
+}
+
+.hidden {
+  display: none;
+}
+
+.cake {
+  font-size: 85px;
+  margin: 20px;
+}
+
+.letter {
+  line-height: 1.9;
+  font-size: 17px;
+  text-align: left;
+  white-space: pre-line;
+}
+
+.gallery {
+  font-size: 42px;
+  margin: 20px;
+}
+
+footer {
+  margin-top: 40px;
+  font-size: 14px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+  <div style="font-size:55px">💗🌷✨</div>
+
+  <h1>Happy Birthday<br>Sohani ❤️</h1>
+
+  <p class="subtitle">
+    Today is not just a special day...<br>
+    It's the day my favourite person was born. 🥹
+  </p>
+
+  <div class="card" id="welcome">
+    <h2>A Little Surprise For You 💌</h2>
+    <p style="margin-top:15px">
+      I made something special just for you.
+    </p>
+    <button onclick="openSurprise()">
+      Open Your Surprise 💖
+    </button>
+  </div>
+
+  <div class="hidden" id="surprise">
+
+    <div class="card">
+      <div class="cake">🎂</div>
+      <h1>Happy Birthday, My Favourite Girl!</h1>
+      <p>You deserve all the happiness in this world. ❤️</p>
+    </div>
+
+    <div class="card">
+      <h2>💌 A Letter For You</h2>
+
+      <p class="letter">
+My Dear Sohani ❤️,
+
+Happy Birthday, meri pyaari ladki! 🥹
+
+Pata hai, tum meri life ki un khoobsurat
+cheezon mein se ho jinke liye main
+hamesha thankful rahunga.
+
+Tumhari smile, tumhari cute si baatein,
+aur tumhara gussa... sab mere liye special hai.
+
+Main chahta hoon tumhari life hamesha
+khushiyon se bhari rahe.
+
+Kabhi apni smile mat khona.
+Tum bahut special ho.
+
+Once again, Happy Birthday! 🎀
+
+Forever yours,
+[Farhan ] ❤️
+      </p>
+    </div>
+
+    <div class="card">
+      <h2>Reasons You're Special 🌹</h2>
+      <p class="letter">
+💗 Your beautiful smile.
+💗 Your cute little talks.
+💗 The way you make ordinary days special.
+💗 Simply because you're YOU.
+      </p>
+    </div>
+
+    <div class="card">
+      <h2>One Last Thing 🥺</h2>
+      <div class="gallery">🧸💐💝</div>
+      <p>
+        I hope this little surprise makes
+        your birthday even more beautiful.
+      </p>
+      <h2 style="margin-top:20px">I Love You, Sohani! ❤️</h2>
+    </div>
+
+  </div>
+
+  <footer>
+    Made with love, just for Sohani ❤️
+  </footer>
+
+</div>
+
+<script>
+function openSurprise() {
+  document.getElementById("welcome").style.display = "none";
+  document.getElementById("surprise").style.display = "block";
+}
+
+function createHeart() {
+  const heart = document.createElement("div");
+  heart.className = "heart";
+  heart.innerHTML = ["❤️","💗","💕","🌸"][Math.floor(Math.random()*4)];
+  heart.style.left = Math.random()*100 + "vw";
+  heart.style.fontSize = (15 + Math.random()*20) + "px";
+  heart.style.animationDuration = (5 + Math.random()*5) + "s";
+  document.body.appendChild(heart);
+  setTimeout(() => heart.remove(), 10000);
+}
+
+setInterval(createHeart, 500);
+</script>
+
+</body>
+</html>
